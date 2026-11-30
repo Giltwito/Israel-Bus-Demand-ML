@@ -1,0 +1,8 @@
+# Planned dependencies; update and pin tested versions after implementation.
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+catboost
